@@ -1,6 +1,7 @@
 
 
 import './App.css';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const skillGroups = [
   {
@@ -101,6 +102,7 @@ function SectionLabel({ children }) {
 function App() {
   return (
     <>
+      <SpeedInsights />
       <header className="navbar">
         <a className="logo" href="#home" aria-label="Chukwuemeke Eseka home">
           CE<span>.</span>
@@ -500,4 +502,3 @@ function App() {
 
 export default App;
 	
-
